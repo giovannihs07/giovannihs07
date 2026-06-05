@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  Backend Developer in training · Systems Engineering @ Universidad de Cartagena<br/>
+  FullStack Developer in training · Systems Engineering @ Universidad de Cartagena<br/>
   Building REST APIs with Spring Boot and exploring the cloud ☁️
 </p>
 
